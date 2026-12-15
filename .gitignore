@@ -1,0 +1,43 @@
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database and personal data
+*.db
+*.sqlite
+*.sqlite3
+
+# Model files
+*.gguf
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+# Old source and backup files
+My-AI-Assistant-Source-Code.zip
+app-old.py
+rag-old.py
+```

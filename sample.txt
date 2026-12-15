@@ -1,0 +1,11 @@
+My AI Assistant adalah aplikasi AI pribadi
+yang dibangun menggunakan Python dan Streamlit.
+
+Aplikasi ini memiliki fitur percakapan,
+penyimpanan riwayat chat, dan Memory.
+
+Memory digunakan untuk menyimpan informasi
+penting seperti tujuan belajar dan preferensi pengguna.
+
+RAG digunakan untuk mencari informasi
+dari dokumen eksternal seperti PDF dan TXT.
