@@ -10,17 +10,6 @@ import uuid
 import json
 import tempfile
 
-from rag import (
-    initialize_rag_tables,
-    load_document,
-    chunk_text,
-    save_document_chunks,
-    calculate_file_hash,
-    get_indexed_documents,
-    delete_document,
-    generate_rag_answer
-)
-
 # ==========================================
 # 1. CONFIGURATION
 # ==========================================
